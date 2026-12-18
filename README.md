@@ -1,2 +1,11 @@
-# dra-gabrielhe-ferreira-dentista-em-catan-aa0509
-Dentista em  — site oficial
+# Dra. Gabrielhe Ferreira Dentista em Catanduva/Implantes Dentários/ Sisos
+
+Site gerado com dados publicos do Google Maps. Layout: Clínica.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
